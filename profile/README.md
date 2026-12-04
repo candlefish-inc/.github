@@ -8,7 +8,7 @@
   <a href="https://candlefish.ai"><img src="https://img.shields.io/badge/site-candlefish.ai-0B0B0C?style=flat-square&labelColor=16181D&color=8FB0F5" alt="candlefish.ai" /></a>
   <a href="https://candlefish.ai/soundline/"><img src="https://img.shields.io/badge/instruments-Soundline-0B0B0C?style=flat-square&labelColor=16181D&color=EC754A" alt="The Soundline" /></a>
   <a href="https://registry.modelcontextprotocol.io/v0.1/servers/ai.candlefish%2Fpublic/versions/latest"><img src="https://img.shields.io/badge/MCP_Registry-ai.candlefish%2Fpublic-0B0B0C?style=flat-square&labelColor=16181D&color=8FB0F5" alt="Official MCP Registry" /></a>
-  <a href="https://mcptry.com/servers/ai.candlefish/public"><img src="https://img.shields.io/badge/mcptry-ai.candlefish%2Fpublic-0B0B0C?style=flat-square&labelColor=16181D&color=EC754A" alt="mcptry listing" /></a>
+  <a href="https://mcptry.com/servers/ai.candlefish/public"><img src="https://mcptry.com/badge/ai.candlefish/public" alt="mcptry" /></a>
   <a href="https://security.candlefish.ai"><img src="https://img.shields.io/badge/security-policy-0B0B0C?style=flat-square&labelColor=16181D&color=A4A4AC" alt="Security Policy" /></a>
 </p>
 
