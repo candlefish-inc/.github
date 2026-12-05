@@ -21,15 +21,15 @@
 | Surface | Endpoint | What it provides |
 |---|---|---|
 | **Human front door** | [`https://candlefish.ai`](https://candlefish.ai) · [`/soundline/`](https://candlefish.ai/soundline/) | Ten live browser-computed mathematical instruments ascending from Challenger Deep (`-35,876 ft`) to the Front Range horizon (`+14,278 ft`), with strict opt-in sound and zero runtime dependencies |
-| **Signed document tree** | [`/manifest.json`](https://candlefish.ai/manifest.json) · [`/llms.txt`](https://candlefish.ai/llms.txt) · [`/llms-full.txt`](https://candlefish.ai/llms-full.txt) | 14 machine-readable documents committed in an RFC 6962 Merkle tree signed offline under `did:web:candlefish.ai`, with DNS-pinned Ed25519 thumbprints at `TXT _candlefish-keys.candlefish.ai` |
+| **Signed document tree** | [`/manifest.json`](https://candlefish.ai/manifest.json) · [`/llms.txt`](https://candlefish.ai/llms.txt) · [`/llms-full.txt`](https://candlefish.ai/llms-full.txt) | 15 machine-readable documents committed in an RFC 6962 Merkle tree signed offline under `did:web:candlefish.ai`, with DNS-pinned Ed25519 thumbprints at `TXT _candlefish-keys.candlefish.ai` |
 | **Transparency anchor** | [`/anchor.json`](https://candlefish.ai/anchor.json) | DSSE envelopes for the offline manifest and online Sounding log, anchored independently in Sigstore Rekor (`rekor.sigstore.dev`) |
 | **Stateless MCP server** | `POST https://candlefish.ai/mcp` (`ai.candlefish/public`) | 13 tools, 3 prompts, and signed resources speaking MCP `2026-07-28`, `2025-11-25`, and `2025-06-18` with zero sign-in |
-| **A2A 1.0 responder** | `POST https://candlefish.ai/a2a` · [`/.well-known/agent-card.json`](https://candlefish.ai/.well-known/agent-card.json) | Stateless A2A 1.0 JSON-RPC responder covering four read-only skills |
+| **A2A 1.0 responder** | `POST https://candlefish.ai/a2a` · [`/.well-known/agent-card.json`](https://candlefish.ai/.well-known/agent-card.json) · [A2A Registry](https://a2aregistry.org/api/agents/fb36f862-f70a-437e-8f4a-55776518ce71) | Stateless A2A 1.0 JSON-RPC responder covering four read-only skills |
 | **The Sounding** | [`/.well-known/agent-skills/candlefish/SKILL.md`](https://candlefish.ai/.well-known/agent-skills/candlefish/SKILL.md) · [`/soundings.json`](https://candlefish.ai/soundings.json) | A voluntary 3-instrument cryptographic challenge earning a key-bound Ed25519 certificate (`cf-sounding+jwt`), a public append-only log entry, and an optional private signed introduction |
 
 ### Independent Verification
 
-Verify the live DNS pins, offline Merkle manifest, 10 browser assets, Sigstore Rekor inclusion proof, Sounding log consistency proof, and Sounding v2 test vector in one zero-dependency command using [`candlefish-inc/candlefish-sounding`](https://github.com/candlefish-inc/candlefish-sounding):
+Verify the live DNS pins, offline Merkle manifest, 11 browser assets, Sigstore Rekor inclusion proof, Sounding log consistency proof, and Sounding v2 test vector in one zero-dependency command using [`candlefish-inc/candlefish-sounding`](https://github.com/candlefish-inc/candlefish-sounding):
 
 ```bash
 git clone https://github.com/candlefish-inc/candlefish-sounding.git
