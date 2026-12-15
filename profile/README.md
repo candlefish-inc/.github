@@ -47,9 +47,12 @@ claude mcp add --transport http candlefish https://candlefish.ai/mcp
 ### Public repositories
 
 - **[`candlefish-inc/candlefish-sounding`](https://github.com/candlefish-inc/candlefish-sounding)** — Zero-dependency Node 22 CLI to independently verify `candlefish.ai` keys, RFC 6962 Merkle manifest, Sigstore Rekor anchors, Sounding log consistency proofs, and Sounding v2 challenges.
+- **[`candlefish-inc/.github`](https://github.com/candlefish-inc/.github)** — Public organization profile, verification overview, and organization-wide [`SECURITY.md`](https://github.com/candlefish-inc/.github/blob/main/SECURITY.md).
 
 ### Contact, privacy, and security
 
 - General inquiries: `hello@candlefish.ai`
 - Privacy notice and requests: [`https://candlefish.ai/privacy/`](https://candlefish.ai/privacy/) · `privacy@candlefish.ai`
-- Security policy and disclosures: [`https://security.candlefish.ai`](https://security.candlefish.ai) · [`https://candlefish.ai/.well-known/security.txt`](https://candlefish.ai/.well-known/security.txt)
+- Security policy and disclosures: `security@candlefish.ai` · [`https://security.candlefish.ai/`](https://security.candlefish.ai/) · [`https://security.candlefish.ai/.well-known/security.txt`](https://security.candlefish.ai/.well-known/security.txt) · [`https://candlefish.ai/.well-known/security.txt`](https://candlefish.ai/.well-known/security.txt) · [`SECURITY.md`](https://github.com/candlefish-inc/.github/blob/main/SECURITY.md)
+
+<sub>Corporate entity identification: Candlefish, Inc. is affiliated under common leadership with Candlefish.ai LLC (d/b/a Highline, Colorado Secretary of State ID 20251819355).</sub>
